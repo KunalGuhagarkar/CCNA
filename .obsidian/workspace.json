@@ -1,0 +1,221 @@
+{
+  "main": {
+    "id": "1b04c236dfdf75c0",
+    "type": "split",
+    "children": [
+      {
+        "id": "9d7858ff519aac5e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bf3b090980b4af42",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CCNA/12-21-Dec-2026.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "12-21-Dec-2026"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3d5287c5bc2eaba4",
+    "type": "split",
+    "children": [
+      {
+        "id": "ba9d687b1753a311",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4f8961e75b2e8918",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "0970a0c68f600717",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "b45b56ec1568c96b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "c5837b9c3c317042",
+    "type": "split",
+    "children": [
+      {
+        "id": "f3d6b1529ef7ccba",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6eed8ad07d764ef4",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "CCN.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "db1f78a4d6131a3b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "CCN.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "cdd8a98210d7499e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "a50bf7eea3201ade",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "1f3fc49eaabb2c26",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "CCN.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "4f8961e75b2e8918",
+  "lastOpenFiles": [
+    "assets/Pasted image 20261221112704.png",
+    "assets/Pasted image 20261221103110.png",
+    "assets/Pasted image 20261221112114.png",
+    "assets/Pasted image 20261221110735.png",
+    "assets/Pasted image 20261221110558.png",
+    "assets/Pasted image 20261221105734.png",
+    "CCNA/12-21-Dec-2026.md",
+    "CCNA/11-16-Dec-2026.md",
+    "CCNA/10-15-Dec-2026.md",
+    "CCNA/9-14-Dec-2026.md",
+    "CCNA/8-10-Dec-2026.md",
+    "CCNA/7-9-Dec-2026.md",
+    "CCNA/6-8-Dec-2026.md",
+    "CCNA/5-7-Dec-2026.md",
+    "CCNA/4-3-Dec-2026.md",
+    "CCNA/3-2-Dec-2026.md",
+    "CCNA/2-1-Dec-2026.md",
+    "CCNA/1-30-Nov-26.md",
+    "assets/Pasted image 20261214105030.png",
+    "assets/Pasted image 20261214115515.png",
+    "assets/Pasted image 20261214112649.png",
+    "assets/Pasted image 20261214105859.png",
+    "assets/Pasted image 20261214105646.png",
+    "CCNA Daywise Breakup.pdf",
+    "assets",
+    "CCN.md",
+    "CCNA"
+  ]
+}
